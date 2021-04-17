@@ -14,12 +14,16 @@ Question 1 Code.
 
 ![image](https://user-images.githubusercontent.com/72952948/115102785-e11e0200-9f12-11eb-858e-405fc95c8c78.png)
 ![image](https://user-images.githubusercontent.com/72952948/115102802-0c085600-9f13-11eb-8ab2-8020787d722e.png)
-![image](https://user-images.githubusercontent.com/72952948/115102830-378b4080-9f13-11eb-9739-a00bfc650d59.png)
+![image](https://user-images.githubusercontent.com/72952948/115102893-8507ad80-9f13-11eb-89db-9ae458dbfb35.png)
 
 
 Question 1 Output, Plots and Predictions.
 
-![image](https://user-images.githubusercontent.com/72952948/114258553-d3093800-998c-11eb-871c-4c0c57c08bcb.png)
+![image](https://user-images.githubusercontent.com/72952948/115102921-a072b880-9f13-11eb-903a-3bb5427cd220.png)
+![image](https://user-images.githubusercontent.com/72952948/115102935-b84a3c80-9f13-11eb-9933-8e780777328d.png)
+![image](https://user-images.githubusercontent.com/72952948/115102944-c4ce9500-9f13-11eb-856d-a908f93065e1.png)
+![image](https://user-images.githubusercontent.com/72952948/115102949-cbf5a300-9f13-11eb-98c6-109da07ac0e8.png)
+![image](https://user-images.githubusercontent.com/72952948/115102953-d1eb8400-9f13-11eb-80da-4ae462d4d7d3.png)
 
 
 # Question 2.
