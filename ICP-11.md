@@ -1,24 +1,20 @@
-In Class Programming on how to use word embedding for natural language processing.
+In Class Programming on image classification with CNN
 
 Marcus Wong Ken Ji
 
-4/9/2021
+4/162021
 
-Description of ICP: Learning about how to use word embedding for natural language processing, how to identify mistakes in order for code to run, and using code on previous datasets.
+Description of ICP: Learning how to observe changes within the given source code that will affect accuracy, predicting and comparing test images, and visualizing accuracy and loss using the history object.
 
 # Question 1.
 
-I began by importing the appropriate libraries and modules from Keras. Then, I identified the three mistakes that were found in the given source code:
-Mistake 1) The input dimension was not provided, therefore I changed it to 2000 in order to match the 2000 words in the tokenizer.
-Mistake 2) The layer size given was 3, I changed it to 6000 in order to represent the dimensions and the number of words.
-Mistake 3) I changed the activation from 'sigmoid' to 'softmax' as it is better for classifying our text input based on our use case. 
-After running the program I was able to obtain an accuracy of 0.6380 and a loss value of 0.7273. 
+I began by importing the appropriate libraries and modules from Keras. Then, I made the appropriate changes by applying the changes all at once to the given source code in order to observe any changes in the performance.
 
 Question 1 Code.
 
 ![image](https://user-images.githubusercontent.com/72952948/114258214-a6542100-998a-11eb-9326-85c5fed9b23e.png)
 
-Question 1 Output
+Question 1 Output, Plots and Predictions.
 
 ![image](https://user-images.githubusercontent.com/72952948/114258553-d3093800-998c-11eb-871c-4c0c57c08bcb.png)
 
