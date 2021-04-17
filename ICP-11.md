@@ -61,4 +61,4 @@ Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5fafdd2
 
 # Conclusion
 
-This week I was able to learn more about the type of activation functions and how word embedding worked in understanding natural language processing. 
+This week I was able to learn more about the how to accurately use image processing in order to predict test images and also used saved models from previous lessons. 
