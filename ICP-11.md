@@ -53,9 +53,8 @@ Question 3 Code.
 
 Question 3 Output and Prediction.
 
-![image](https://user-images.githubusercontent.com/72952948/115103513-095c2f80-9f18-11eb-8f5d-1235353aa3b0.png)
-![image](https://user-images.githubusercontent.com/72952948/115103520-12e59780-9f18-11eb-9026-9746734eda88.png)
-
+![image](https://user-images.githubusercontent.com/72952948/115104974-bdae8380-9f21-11eb-8bbc-970c9235d3ff.png)
+![image](https://user-images.githubusercontent.com/72952948/115104987-d0c15380-9f21-11eb-9658-6e447225b3ed.png)
 
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5fafdd2f-2491-41c9-8ff5-ad0d0050f8c7
 
