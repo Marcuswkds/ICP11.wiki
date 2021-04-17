@@ -8,11 +8,14 @@ Description of ICP: Learning how to observe changes within the given source code
 
 # Question 1.
 
-I began by importing the appropriate libraries and modules from Keras. Then, I made the appropriate changes by applying the changes all at once to the given source code in order to observe any changes in the performance.
+I began by importing the appropriate libraries and modules from Keras. Then, I made the appropriate changes by applying the changes all at once to the given source code in order to observe any changes in the performance. After running the code, I was able to obtain an accuracy score of 70.17% and accurately predicted the 4 test images.
 
 Question 1 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/114258214-a6542100-998a-11eb-9326-85c5fed9b23e.png)
+![image](https://user-images.githubusercontent.com/72952948/115102785-e11e0200-9f12-11eb-858e-405fc95c8c78.png)
+![image](https://user-images.githubusercontent.com/72952948/115102802-0c085600-9f13-11eb-8ab2-8020787d722e.png)
+![image](https://user-images.githubusercontent.com/72952948/115102830-378b4080-9f13-11eb-9739-a00bfc650d59.png)
+
 
 Question 1 Output, Plots and Predictions.
 
