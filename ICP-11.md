@@ -28,19 +28,24 @@ Question 1 Output, Plots and Predictions.
 
 # Question 2.
 
-For Question 2, I added the specified layers that was given to us in the lesson document in order to compare it with question 1. Besides adding the layers, I also repeated most of what I did in question 1 such as predicting the test images and obtained an accuracy of 
+For Question 2, I added the specified layers that was given to us in the lesson document in order to compare it with question 1. Besides adding the layers, I also repeated most of what I did in question 1 such as predicting the test images. I was able to obtain an accuracy score of 79.01%. The predictions for the 4 test images were also very accurate, as 4 out of 4 of the test images were predicted correctly. 
 Question 2 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/114258317-6e011280-998b-11eb-9be7-b312ca6a7bd0.png)
+![image](https://user-images.githubusercontent.com/72952948/115104636-7b844280-9f1f-11eb-853d-c3e214339eb1.png)
+![image](https://user-images.githubusercontent.com/72952948/115104649-89d25e80-9f1f-11eb-9b32-5bafbf12b747.png)
+![image](https://user-images.githubusercontent.com/72952948/115104658-92c33000-9f1f-11eb-8a56-7637e50a43da.png)
 
-Question 2 Output 
+Question 2 Output, Plots and Predictions.
 
-![image](https://user-images.githubusercontent.com/72952948/114258970-2466f680-9990-11eb-8c13-696ac73555dd.png)
+![image](https://user-images.githubusercontent.com/72952948/115104682-b38b8580-9f1f-11eb-9de4-55b4abe6fab1.png)
+![image](https://user-images.githubusercontent.com/72952948/115104688-bdad8400-9f1f-11eb-9618-e3b64473bddb.png)
+![image](https://user-images.githubusercontent.com/72952948/115104690-c43bfb80-9f1f-11eb-82f2-c0e4bad8ab40.png)
+![image](https://user-images.githubusercontent.com/72952948/115104696-cb630980-9f1f-11eb-8693-d3a70ef32254.png)
 
 
 # Question 3.
 
-For Question 3, I repeated the steps in question 2, but trained the dataset
+For Question 3, I repeated the steps in question 2, and was able to obtain an accuracy score of 70.17%. There were 3 out of 4 correct predictions.
 
 Question 3 Code.
 
