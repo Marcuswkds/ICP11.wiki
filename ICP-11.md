@@ -45,7 +45,7 @@ Question 2 Output, Plots and Predictions.
 
 # Question 3.
 
-For Question 3, I repeated the steps in question 2, and was able to obtain an accuracy score of 70.17%. There were 3 out of 4 correct predictions.
+For Question 3, I repeated the steps in question 2, and was able to obtain an accuracy score of 79.01%. There were 4 out of 4 correct predictions.
 
 Question 3 Code.
 
