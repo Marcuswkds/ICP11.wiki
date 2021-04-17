@@ -8,7 +8,7 @@ Description of ICP: Learning how to observe changes within the given source code
 
 # Question 1.
 
-I began by importing the appropriate libraries and modules from Keras. Then, I made the appropriate changes by applying the changes all at once to the given source code in order to observe any changes in the performance. After running the code, I was able to obtain an accuracy score of 70.17% and accurately predicted the 4 test images.
+I began by importing the appropriate libraries and modules from Keras. In order to compare the performance, I added some code to make the given source code run and predicted the 4 test images. After running the code, I was able to obtain an accuracy score of 70.17% and accurately predicted 3 of the 4 test images.
 
 Question 1 Code.
 
@@ -28,7 +28,7 @@ Question 1 Output, Plots and Predictions.
 
 # Question 2.
 
-For Question 2, I added the embedding layer in order to see if there were any improvements. After adding the embedding layer, I was not able to observe any significant changes or improvements. I was able to obtain an accuracy of 0.6021 and a loss of 0.7521.
+For Question 2, I added the specified layers that was given to us in the lesson document in order to compare it with question 1. Besides adding the layers, I also repeated most of what I did in question 1 such as predicting the test images and obtained an accuracy of 
 Question 2 Code.
 
 ![image](https://user-images.githubusercontent.com/72952948/114258317-6e011280-998b-11eb-9be7-b312ca6a7bd0.png)
@@ -40,27 +40,19 @@ Question 2 Output
 
 # Question 3.
 
-For Question 3, I used the given source code on a different dataset that we have used in the previous classes named '20_newsgroup'. By doing this I was able to obtain an accuracy of 0.8246 and a loss of 0.9846. I was also able to plot the graphs for the Accuracy and Loss as well as predict the value for the bonus questions.
+For Question 3, I repeated the steps in question 2, but trained the dataset
 
 Question 3 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/114258657-bb7e7f00-998d-11eb-85a1-b84ddb3e184f.png)
-![image](https://user-images.githubusercontent.com/72952948/114258668-d650f380-998d-11eb-98e1-51a09cf7c632.png)
+![image](https://user-images.githubusercontent.com/72952948/115103554-4fb18e80-9f18-11eb-9f11-153995035a40.png)
 
-Question 3 Output.
+Question 3 Output and Prediction.
 
-![image](https://user-images.githubusercontent.com/72952948/114258731-55462c00-998e-11eb-98eb-10cc125dfdd7.png)
-
-Question 3 Model Accuracy.
-
-![image](https://user-images.githubusercontent.com/72952948/114258682-f97ba300-998d-11eb-818b-e79c7007316e.png)
-
-Question 3 Model Loss.
-
-![image](https://user-images.githubusercontent.com/72952948/114259113-3b5a1880-9991-11eb-8b89-db1cc0e15688.png)
+![image](https://user-images.githubusercontent.com/72952948/115103513-095c2f80-9f18-11eb-8f5d-1235353aa3b0.png)
+![image](https://user-images.githubusercontent.com/72952948/115103520-12e59780-9f18-11eb-9026-9746734eda88.png)
 
 
-Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c9eb4639-562c-4092-8af9-ad0600522ad0
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5fafdd2f-2491-41c9-8ff5-ad0d0050f8c7
 
 # Conclusion
 
